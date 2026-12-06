@@ -23,7 +23,7 @@ if (contactForm) {
         window.location.href = mailtoLink;
 
         document.getElementById("form-status").textContent =
-            "An email application should open with your message prepared.";
+            "Your email application should open with your message prepared.";
     });
 }
 

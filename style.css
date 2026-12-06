@@ -22,7 +22,7 @@ body {
 
 header {
     width: 100%;
-    background-color: #171b24;
+    background-color: #000614;
     border-bottom: 1px solid #303642;
 
     position: sticky;
@@ -104,15 +104,17 @@ header {
 /* HOME SECTION */
 
 .home {
-    max-width: 1200px;
-    min-height: 500px;
+    max-width: 1600px;
+    min-height: 700px;
     margin: auto;
-    padding: 80px 30px;
+    padding: 80px 220px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 50px;
+
+    background-color: #141b2b;
 }
 
 /* Home Text Content */
@@ -413,7 +415,7 @@ header {
 
 .projects {
     padding: 80px 30px;
-    background-color: #171b24;
+    background-color: #141b2b;
     border-top: 1px solid #303642;
 }
 
@@ -857,7 +859,7 @@ header {
 .timeline-dot {
     position: absolute;
 
-    left: -25px;
+    left: -27.3px;
     top: 5px;
 
     width: 14px;
